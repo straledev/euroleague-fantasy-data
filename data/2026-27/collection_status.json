@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-16 17:30",
-  "played_games": 167,
-  "stored_games": 167,
-  "verified_games": 167,
+  "updated_utc": "2026-12-17 13:40",
+  "played_games": 170,
+  "stored_games": 170,
+  "verified_games": 170,
   "rounds_complete": [
     1,
     2,
@@ -19,7 +19,8 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "missing_or_unverified": []
 }
