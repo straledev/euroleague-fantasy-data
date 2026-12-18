@@ -1,21 +1,21 @@
 player_id,player,team,dunkest_id,fantasy_name,fantasy_team,position,match_method,games,minutes
-P014277,"BASSOUMBA, YOHAN",ASV,,,,,unmatched,5,32.9
-P015164,"BESSON, HUGO",ASV,11519,H. Besson,ASV,Guard,team_and_name,16,301.2
-P009035,"BOLOMBOY, JOEL",ASV,3822,J. Bolomboy,ASV,Center,team_and_name,15,286.4
+P014277,"BASSOUMBA, YOHAN",ASV,,,,,unmatched,6,36.9
+P015164,"BESSON, HUGO",ASV,11519,H. Besson,ASV,Guard,team_and_name,17,322.8
+P009035,"BOLOMBOY, JOEL",ASV,3822,J. Bolomboy,ASV,Center,team_and_name,16,311.2
 P013269,"CALE, MYLES",ASV,4129,M. Cale,ASV,Guard,team_and_name,5,79.3
 P015166,"CROWDER, JAE",ASV,11516,J. Crowder,ASV,Forward,team_and_name,12,273.2
 P007483,"DOSSOU-YOVO, MATHIS",ASV,11518,M. Dossou-yovo,ASV,Forward,team_and_name,6,91.3
-P015161,"FODZO DADA, MARC-OWEN",ASV,11521,M. Fodzo Dada,ASV,Guard,team_and_name,16,240.8
-P013900,"GACH, BOTH",ASV,7338,B. Gach,ASV,Forward,team_and_name,17,371.4
+P015161,"FODZO DADA, MARC-OWEN",ASV,11521,M. Fodzo Dada,ASV,Guard,team_and_name,17,243.3
+P013900,"GACH, BOTH",ASV,7338,B. Gach,ASV,Forward,team_and_name,18,398.1
 P000229,"JACKSON, EDWIN",ASV,4005,E. Jackson,ASV,Forward,team_and_name,6,96.8
-P003526,"LIGHTY, DAVID",ASV,3985,D. Lighty,ASV,Forward,team_and_name,15,162.9
-P012618,"MASSA, BODIAN",ASV,7232,B. Massa,ASV,Forward,team_and_name,17,254.9
+P003526,"LIGHTY, DAVID",ASV,3985,D. Lighty,ASV,Forward,team_and_name,16,175.4
+P012618,"MASSA, BODIAN",ASV,7232,B. Massa,ASV,Forward,team_and_name,18,268.1
 P015163,"MILLS, PATTY",ASV,11514,P. Mills,ASV,Guard,team_and_name,12,257.5
 P006832,"PONS, YVES",ASV,11520,Y. Pons,ASV,Forward,team_and_name,10,131.4
 P014597,"SANZ, LORENZ",ASV,,,,,unmatched,1,1.2
-P011980,"SESTINA, NATHAN",ASV,7243,N. Sestina,ASV,Forward,team_and_name,17,250.1
-P015162,"WASHINGTON JR, TYTY",ASV,11517,T. Washington,ASV,Guard,team_and_name,13,271.7
-P015165,"WATERS, TREMONT",ASV,11515,T. Waters,ASV,Guard,team_and_name,16,296.9
+P011980,"SESTINA, NATHAN",ASV,7243,N. Sestina,ASV,Forward,team_and_name,18,286.2
+P015162,"WASHINGTON JR, TYTY",ASV,11517,T. Washington,ASV,Guard,team_and_name,14,298.6
+P015165,"WATERS, TREMONT",ASV,11515,T. Waters,ASV,Guard,team_and_name,17,328.6
 P007553,"BALCEROWSKI, OLEK",BAR,3980,A. Balcerowski,BAR,Center,team_and_name,17,279.7
 P009992,"BRIZUELA, DARIO",BAR,3967,D. Brizuela,BAR,Guard,team_and_name,15,301.4
 P015141,"EVBUOMWAN, TOSAN",BAR,11499,T. Evbuomwan,BAR,Forward,team_and_name,9,144.1
@@ -63,35 +63,35 @@ P003783,"UGURLU, BERK",BES,4088,B. Ugurlu,BJK,Guard,team_and_name,8,103.0
 P013403,"WALKER IV, LONNIE",BES,4688,L. Walker IV,BJK,Guard,team_and_name,9,196.6
 P006661,"WILBEKIN, SCOTTIE",BES,3842,S. Wilbekin,BJK,Guard,team_and_name,17,406.9
 P004554,"ZIZIC, ANTE",BES,3898,A. Zizic,BJK,Center,team_and_name,15,233.5
-P011286,"BACON, DWAYNE",DUB,7201,D. Bacon,DUB,Forward,team_and_name,17,456.0
-P003458,"BERTANS, DAVIS",DUB,7216,D. Bertans,DUB,Forward,team_and_name,9,104.5
-P011231,"BLOSSOMGAME, JARON",DUB,3907,J. Blossomgame,DUB,Forward,team_and_name,17,306.5
+P011286,"BACON, DWAYNE",DUB,7201,D. Bacon,DUB,Forward,team_and_name,18,465.8
+P003458,"BERTANS, DAVIS",DUB,7216,D. Bertans,DUB,Forward,team_and_name,10,112.1
+P011231,"BLOSSOMGAME, JARON",DUB,3907,J. Blossomgame,DUB,Forward,team_and_name,18,329.9
 P005942,"DANGUBIC, NEMANJA",DUB,7248,N. Dangubic,DUB,Forward,team_and_name,6,56.8
 P014027,"DIAKITE, MAMADI",DUB,8368,M. Diakite,DUB,Center,team_and_name,16,170.1
-PJUJ,"HUERTAS, MARCELINHO",DUB,10947,M. Huertas,DUB,Guard,team_and_name,6,63.0
-P012796,"KABENGELE, MFIONDU",DUB,4233,M. Kabengele,DUB,Center,team_and_name,17,398.5
-P014031,"KONDIC, KOSTA",DUB,8623,K. Kondic,DUB,Guard,team_and_name,9,77.6
+PJUJ,"HUERTAS, MARCELINHO",DUB,10947,M. Huertas,DUB,Guard,team_and_name,7,84.9
+P012796,"KABENGELE, MFIONDU",DUB,4233,M. Kabengele,DUB,Center,team_and_name,18,412.4
+P014031,"KONDIC, KOSTA",DUB,8623,K. Kondic,DUB,Guard,team_and_name,10,86.7
 P014731,"MINTZ, DAVION",DUB,11498,D. Mintz,DUB,Guard,team_and_name,10,121.3
-P006540,"MUSA, DZANAN",DUB,3790,D. Musa,DUB,Guard,team_and_name,10,187.0
-P011212,"OKOBO, ELIE",DUB,3807,E. Okobo,DUB,Guard,team_and_name,17,436.6
-P011194,"PETRUSEV, FILIP",DUB,3926,F. Petrusev,DUB,Forward,team_and_name,16,241.2
-P001133,"SHENGELIA, TORNIKE",DUB,3774,T. Shengelia,DUB,Forward,team_and_name,16,257.2
-P008855,"WALKUP, THOMAS",DUB,3861,T. Walkup,DUB,Guard,team_and_name,10,136.6
+P006540,"MUSA, DZANAN",DUB,3790,D. Musa,DUB,Guard,team_and_name,11,214.5
+P011212,"OKOBO, ELIE",DUB,3807,E. Okobo,DUB,Guard,team_and_name,18,462.4
+P011194,"PETRUSEV, FILIP",DUB,3926,F. Petrusev,DUB,Forward,team_and_name,17,267.3
+P001133,"SHENGELIA, TORNIKE",DUB,3774,T. Shengelia,DUB,Forward,team_and_name,17,273.9
+P008855,"WALKUP, THOMAS",DUB,3861,T. Walkup,DUB,Guard,team_and_name,11,154.7
 P012606,"WRIGHT IV, MCKINLEY",DUB,4096,M. Wright,DUB,Guard,team_and_name,16,387.2
-P013402,"BLAKENEY, ANTONIO",HTA,4675,A. Blakeney,HTA,Guard,team_and_name,17,370.9
-P009846,"BRYANT, ELIJAH",HTA,3903,E. Bryant,HTA,Guard,team_and_name,17,484.4
+P013402,"BLAKENEY, ANTONIO",HTA,4675,A. Blakeney,HTA,Guard,team_and_name,18,393.1
+P009846,"BRYANT, ELIJAH",HTA,3903,E. Bryant,HTA,Guard,team_and_name,18,510.3
 P012096,"CABOCLO, BRUNO",HTA,3818,B. Caboclo,HTA,Center,team_and_name,8,56.1
 P008912,"CARRINGTON, KHADEEN",HTA,4159,K. Carrington,HTA,Guard,team_and_name,5,19.3
-P015153,"COFFEY, AMIR",HTA,11507,A. Coffey,HTA,Forward,team_and_name,13,247.2
-P015152,"GERMAN, EUGENE",HTA,11509,E. German,HTA,Guard,team_and_name,13,115.2
-P010550,"GINAT, TOMER",HTA,4165,T. Ginat,HTA,Forward,team_and_name,3,10.4
-P008987,"LEDAY, ZACH",HTA,3799,Z. Leday,HTA,Forward,team_and_name,17,361.4
+P015153,"COFFEY, AMIR",HTA,11507,A. Coffey,HTA,Forward,team_and_name,14,266.8
+P015152,"GERMAN, EUGENE",HTA,11509,E. German,HTA,Guard,team_and_name,14,119.5
+P010550,"GINAT, TOMER",HTA,4165,T. Ginat,HTA,Forward,team_and_name,4,13.2
+P008987,"LEDAY, ZACH",HTA,3799,Z. Leday,HTA,Forward,team_and_name,18,377.7
 P002580,"MICIC, VASILIJE",HTA,7193,V. Micic,HTA,Guard,team_and_name,14,380.8
-P011823,"ODIASE, TAI",HTA,4073,T. Odiase,HTA,Center,team_and_name,16,217.7
-P012788,"OTURU, DAN",HTA,3857,D. Oturu,HTA,Center,team_and_name,17,369.4
-P002939,"SATORANSKY, TOMAS",HTA,3841,T. Satoransky,HTA,Guard,team_and_name,16,354.3
-P015151,"TOPPIN, JACOB",HTA,11508,J. Toppin,HTA,Forward,team_and_name,10,111.7
-P013284,"WAINRIGHT, ISH",HTA,4167,I. Wainright,HTA,Forward,team_and_name,17,301.4
+P011823,"ODIASE, TAI",HTA,4073,T. Odiase,HTA,Center,team_and_name,17,233.6
+P012788,"OTURU, DAN",HTA,3857,D. Oturu,HTA,Center,team_and_name,18,388.2
+P002939,"SATORANSKY, TOMAS",HTA,3841,T. Satoransky,HTA,Guard,team_and_name,17,386.3
+P015151,"TOPPIN, JACOB",HTA,11508,J. Toppin,HTA,Forward,team_and_name,11,128.1
+P013284,"WAINRIGHT, ISH",HTA,4167,I. Wainright,HTA,Forward,team_and_name,18,327.0
 P012742,"DOZIER, PJ",IST,4758,P. Dozier,EFS,Guard,team_and_name,13,185.6
 P013667,"FERNANDO, BRUNO",IST,4808,B. Fernando,EFS,Center,team_and_name,14,262.3
 P005985,"JAMES, MIKE",IST,3765,M. James,EFS,Guard,team_and_name,3,85.7
@@ -107,23 +107,23 @@ P003112,"SARIC, DARIO",IST,11487,D. Saric,EFS,Forward,team_and_name,17,436.9
 P008099,"STRAZEL, MATTHEW",IST,3993,M. Strazel,EFS,Guard,team_and_name,17,396.6
 P006372,"YILMAZ, ERKAN",IST,4007,E. Yilmaz,EFS,Forward,team_and_name,7,44.3
 P005368,"YUSTA, SANTI",IST,11488,S. Yusta,EFS,Forward,team_and_name,16,219.5
-P003733,"ABALDE, ALBERTO",MAD,3991,A. Abalde,RMB,Forward,team_and_name,15,282.0
-P005928,"CAMPAZZO, FACUNDO",MAD,3772,F. Campazzo,RMB,Guard,team_and_name,12,240.6
+P003733,"ABALDE, ALBERTO",MAD,3991,A. Abalde,RMB,Forward,team_and_name,16,294.9
+P005928,"CAMPAZZO, FACUNDO",MAD,3772,F. Campazzo,RMB,Guard,team_and_name,13,261.4
 P009005,"DECK, GABRIEL",MAD,3803,G. Deck,RMB,Forward,team_and_name,3,51.3
-P011247,"FELIZ, ANDRES",MAD,3851,A. Feliz,RMB,Guard,team_and_name,17,379.6
-P012613,"JANTUNEN, MIKAEL",MAD,3869,M. Jantunen,RMB,Forward,team_and_name,10,181.7
-P015103,"JONES, DAMIAN",MAD,11536,D. Jones,RMB,Center,team_and_name,17,231.3
-PTGB,"LLULL, SERGIO",MAD,3977,S. Llull,RMB,Guard,team_and_name,7,100.8
+P011247,"FELIZ, ANDRES",MAD,3851,A. Feliz,RMB,Guard,team_and_name,18,404.8
+P012613,"JANTUNEN, MIKAEL",MAD,3869,M. Jantunen,RMB,Forward,team_and_name,11,204.1
+P015103,"JONES, DAMIAN",MAD,11536,D. Jones,RMB,Center,team_and_name,18,241.3
+PTGB,"LLULL, SERGIO",MAD,3977,S. Llull,RMB,Guard,team_and_name,8,107.8
 P012080,"LUWAWU-CABARROT, TIMOTHE",MAD,3864,T. Luwawu-Cabarrot,RMB,Forward,team_and_name,16,312.7
-P007027,"MALEDON, THEO",MAD,3850,T. Maledon,RMB,Guard,team_and_name,14,321.6
-P009213,"NDIAYE, ELI",MAD,3978,E. Ndiaye,RMB,Forward,team_and_name,2,13.1
-P014006,"OKEKE, CHUMA",MAD,7194,C. Okeke,RMB,Forward,team_and_name,15,277.2
-P010393,"PRADILLA, JAIME",MAD,4257,J. Pradilla,RMB,Forward,team_and_name,17,263.9
-P008384,"PROCIDA, GABRIELE",MAD,3916,G. Procida,RMB,Forward,team_and_name,12,174.7
+P007027,"MALEDON, THEO",MAD,3850,T. Maledon,RMB,Guard,team_and_name,15,343.8
+P009213,"NDIAYE, ELI",MAD,3978,E. Ndiaye,RMB,Forward,team_and_name,3,28.4
+P014006,"OKEKE, CHUMA",MAD,7194,C. Okeke,RMB,Forward,team_and_name,16,296.5
+P010393,"PRADILLA, JAIME",MAD,4257,J. Pradilla,RMB,Forward,team_and_name,18,281.5
+P008384,"PROCIDA, GABRIELE",MAD,3916,G. Procida,RMB,Forward,team_and_name,13,187.3
 P006833,"SARR, OLIVIER",MAD,11534,O. Sarr,RMB,Center,team_and_name,5,50.3
 P015102,"SHULGA, MAKSYM",MAD,11535,M. Shulga,RMB,Guard,team_and_name,4,20.9
 P015244,"SMITH JR, NICK",MAD,12145,N. Smith Jr,RMB,Guard,team_and_name,14,168.6
-P005791,"TAVARES, WALTER",MAD,3769,W. Tavares,RMB,Center,team_and_name,17,354.9
+P005791,"TAVARES, WALTER",MAD,3769,W. Tavares,RMB,Center,team_and_name,18,369.3
 P011816,"AKELE, NICOLA",MIL,4016,N. Akele,MIL,Forward,team_and_name,1,0.3
 P008985,"BOLMARO, LEANDRO",MIL,3881,L. Bolmaro,MIL,Guard,team_and_name,16,378.9
 P007056,"BOOKER, DEVIN",MIL,3860,D. Booker,MIL,Center,team_and_name,9,140.3
@@ -170,20 +170,20 @@ P001255,"PAPANIKOLAOU, KOSTAS",OLY,3867,K. Papanikolaou,OLY,Forward,team_and_nam
 P010091,"PLOTAS, NIKOLAOS",OLY,11524,N. Plotas,OLY,Guard,team_and_name,3,25.1
 P003469,"VEZENKOV, SASHA",OLY,3766,S. Vezenkov,OLY,Forward,team_and_name,15,411.1
 P012610,"WARD, TYSON",OLY,3846,T. Ward,OLY,Forward,team_and_name,17,424.0
-P013384,"BROOKS, ARMONI",PAM,3833,A. Brooks,VBC,Guard,team_and_name,17,362.0
-P014741,"CARDENAS, ALVARO",PAM,11541,A. Cardenas,VBC,Guard,team_and_name,15,203.4
-P014740,"CORBALAN, GONZALO",PAM,11537,G. Corbalan,VBC,Guard,team_and_name,14,192.4
+P013384,"BROOKS, ARMONI",PAM,3833,A. Brooks,VBC,Guard,team_and_name,18,388.8
+P014741,"CARDENAS, ALVARO",PAM,11541,A. Cardenas,VBC,Guard,team_and_name,16,214.6
+P014740,"CORBALAN, GONZALO",PAM,11537,G. Corbalan,VBC,Guard,team_and_name,15,206.8
 P014739,"GUEYE, MOUHAMADOU",PAM,11538,M. Gueye,VBC,Forward,team_and_name,7,47.9
-P000796,"MIROTIC, NIKOLA",PAM,3773,N. Mirotic,VBC,Forward,team_and_name,13,226.3
+P000796,"MIROTIC, NIKOLA",PAM,3773,N. Mirotic,VBC,Forward,team_and_name,14,242.1
 P014115,"MOORE, OMARI",PAM,7210,O. Moore,VBC,Guard,team_and_name,13,139.8
-P010581,"OSETKOWSKI, DYLAN",PAM,7215,D. Osetkowski,VBC,Forward,team_and_name,17,346.9
-P006643,"PUERTO, JOSEP",PAM,4258,J. Puerto,VBC,Guard,team_and_name,17,238.1
+P010581,"OSETKOWSKI, DYLAN",PAM,7215,D. Osetkowski,VBC,Forward,team_and_name,18,369.4
+P006643,"PUERTO, JOSEP",PAM,4258,J. Puerto,VBC,Guard,team_and_name,18,247.4
 P012738,"REUVERS, NATHAN",PAM,7237,N. Reuvers,VBC,Forward,team_and_name,7,113.0
-P011214,"RIVERO, JASIEL",PAM,3862,J. Rivero,VBC,Center,team_and_name,16,256.1
-P011706,"SAINT-SUPERY, MARIO",PAM,11540,M. Saint-supery,VBC,Guard,team_and_name,14,195.9
-P010545,"SAKO, NEAL",PAM,3884,N. Sako,VBC,Center,team_and_name,17,303.8
-P012608,"SHORTS, TJ",PAM,3795,T. Shorts,VBC,Guard,team_and_name,17,395.9
-P011217,"TAYLOR, KAMERON",PAM,7218,K. Taylor,VBC,Forward,team_and_name,17,403.6
+P011214,"RIVERO, JASIEL",PAM,3862,J. Rivero,VBC,Center,team_and_name,17,274.4
+P011706,"SAINT-SUPERY, MARIO",PAM,11540,M. Saint-supery,VBC,Guard,team_and_name,15,216.6
+P010545,"SAKO, NEAL",PAM,3884,N. Sako,VBC,Center,team_and_name,18,317.9
+P012608,"SHORTS, TJ",PAM,3795,T. Shorts,VBC,Guard,team_and_name,18,416.2
+P011217,"TAYLOR, KAMERON",PAM,7218,K. Taylor,VBC,Forward,team_and_name,18,430.2
 P007527,"BADIO, BRANCOU",PAN,4251,B. Badio,PAO,Guard,team_and_name,16,256.9
 P006760,"BONGA, ISAAC",PAN,3934,I. Bonga,PAO,Forward,team_and_name,15,276.7
 P008811,"FALL, MOUSTAPHA",PAN,3797,M. Fall,PAO,Center,team_and_name,11,86.6
@@ -249,36 +249,36 @@ P011157,"MOTLEY, JOHNATHAN",RED,4164,J. Motley,CZV,Center,team_and_name,7,88.6
 P013363,"NWORA, JORDAN",RED,3793,J. Nwora,CZV,Forward,team_and_name,17,402.7
 P011982,"OJELEYE, SEMI",RED,4246,S. Ojeleye,CZV,Forward,team_and_name,16,356.6
 P010391,"WEILER-BABB, NICK",RED,3940,N. Weiler-Babb,CZV,Guard,team_and_name,17,329.8
-P014015,"BACOT JR., ARMANDO",TEL,7867,A. Bacot,MTA,Center,team_and_name,14,166.3
+P014015,"BACOT JR., ARMANDO",TEL,7867,A. Bacot,MTA,Center,team_and_name,15,179.5
 P012597,"BALDWIN, KAMAR",TEL,3917,K. Baldwin,MTA,Guard,team_and_name,6,126.5
-P014127,"BRISSETT, O'SHAE J",TEL,7197,O. Brissett,MTA,Forward,team_and_name,17,399.5
-P013699,"CLARK III, JIMMY",TEL,4884,J. Clark III,MTA,Guard,team_and_name,17,372.4
-P009783,"COLSON, BONZIE",TEL,3810,B. Colson,MTA,Forward,team_and_name,17,332.3
-P007990,"DIBARTOLOMEO, JOHN",TEL,3988,J. Dibartolomeo,MTA,Guard,team_and_name,7,90.4
-P006835,"HOARD, JAYLEN",TEL,3812,J. Hoard,MTA,Forward,team_and_name,17,431.4
+P014127,"BRISSETT, O'SHAE J",TEL,7197,O. Brissett,MTA,Forward,team_and_name,18,430.1
+P013699,"CLARK III, JIMMY",TEL,4884,J. Clark III,MTA,Guard,team_and_name,18,400.2
+P009783,"COLSON, BONZIE",TEL,3810,B. Colson,MTA,Forward,team_and_name,18,349.6
+P007990,"DIBARTOLOMEO, JOHN",TEL,3988,J. Dibartolomeo,MTA,Guard,team_and_name,8,103.5
+P006835,"HOARD, JAYLEN",TEL,3812,J. Hoard,MTA,Forward,team_and_name,18,454.1
 P014120,"LAVI, GUR",TEL,7241,G. Lavi,MTA,Forward,team_and_name,2,14.6
-P014012,"LEAF, TJ",TEL,7204,T. Leaf,MTA,Forward,team_and_name,12,129.5
+P014012,"LEAF, TJ",TEL,7204,T. Leaf,MTA,Forward,team_and_name,13,138.5
 P010781,"LUNDBERG, IFFE",TEL,3905,I. Lundberg,MTA,Guard,team_and_name,6,138.2
-P011052,"MADAR, YAM",TEL,3930,Y. Madar,MTA,Guard,team_and_name,17,368.6
-P013381,"RAYMAN, WILLIAM",TEL,4378,W. Rayman,MTA,Forward,team_and_name,11,56.5
-P011219,"SORKIN, ROMAN",TEL,3910,R. Sorkin,MTA,Center,team_and_name,17,300.8
+P011052,"MADAR, YAM",TEL,3930,Y. Madar,MTA,Guard,team_and_name,18,388.8
+P013381,"RAYMAN, WILLIAM",TEL,4378,W. Rayman,MTA,Forward,team_and_name,12,58.4
+P011219,"SORKIN, ROMAN",TEL,3910,R. Sorkin,MTA,Center,team_and_name,18,325.6
 P004132,"THEIS, DANIEL",TEL,4882,D. Theis,MTA,Center,team_and_name,13,235.4
-P015085,"WALLACE, KEATON",TEL,11522,K. Wallace,MTA,Guard,team_and_name,17,262.6
+P015085,"WALLACE, KEATON",TEL,11522,K. Wallace,MTA,Guard,team_and_name,18,281.9
 P009863,"BALDWIN IV, WADE",ULK,3771,W. Baldwin,FBT,Guard,team_and_name,17,409.0
-P013506,"BINGHAM, MARCUS",ULK,4712,M. Bingham,FBT,Center,team_and_name,16,248.8
-P007929,"BITIM, ONURALP",ULK,4698,O. Bitim,FBT,Forward,team_and_name,1,0.1
-P004888,"CLYBURN, WILL",ULK,3777,W. Clyburn,FBT,Forward,team_and_name,17,381.0
-P013367,"FORREST, TRENT",ULK,3815,T. Forrest,FBT,Guard,team_and_name,15,260.2
-P014124,"HORTON TUCKER, TALEN",ULK,8567,T. Horton-Tucker,FBT,Guard,team_and_name,17,348.3
-P014733,"JUZANG, JOHNNY",ULK,11505,J. Juzang,FBT,Forward,team_and_name,11,151.8
+P013506,"BINGHAM, MARCUS",ULK,4712,M. Bingham,FBT,Center,team_and_name,17,263.1
+P007929,"BITIM, ONURALP",ULK,4698,O. Bitim,FBT,Forward,team_and_name,2,5.7
+P004888,"CLYBURN, WILL",ULK,3777,W. Clyburn,FBT,Forward,team_and_name,18,409.4
+P013367,"FORREST, TRENT",ULK,3815,T. Forrest,FBT,Guard,team_and_name,16,270.9
+P014124,"HORTON TUCKER, TALEN",ULK,8567,T. Horton-Tucker,FBT,Guard,team_and_name,18,376.1
+P014733,"JUZANG, JOHNNY",ULK,11505,J. Juzang,FBT,Forward,team_and_name,12,163.7
 P014168,"KEY, BRAXTON",ULK,8727,B. Key,FBT,Forward,team_and_name,11,239.4
-P007200,"LARKIN, SHANE",ULK,3767,S. Larkin,FBT,Guard,team_and_name,13,263.4
+P007200,"LARKIN, SHANE",ULK,3767,S. Larkin,FBT,Guard,team_and_name,14,283.5
 P002969,"MAHMUTOGLU, MELIH",ULK,4000,M. Mahmutoglu,FBT,Guard,team_and_name,1,10.0
 P002849,"MELLI, NICOLO",ULK,3801,N. Melli,FBT,Forward,team_and_name,10,202.5
-P015405,"POWELL, DWIGHT",ULK,13948,D. Powell,FBT,Center,team_and_name,8,143.6
-P002968,"SANLI, SERTAC",ULK,3984,S. Sanli,FBT,Center,team_and_name,15,178.8
-P006896,"SARGIUNAS, IGNAS",ULK,11506,I. Sargiunas,FBT,Guard,team_and_name,12,147.6
-P007831,"SHIELDS, SHAVON",ULK,3775,S. Shields,FBT,Forward,team_and_name,17,417.2
+P015405,"POWELL, DWIGHT",ULK,13948,D. Powell,FBT,Center,team_and_name,9,164.9
+P002968,"SANLI, SERTAC",ULK,3984,S. Sanli,FBT,Center,team_and_name,16,189.4
+P006896,"SARGIUNAS, IGNAS",ULK,11506,I. Sargiunas,FBT,Guard,team_and_name,13,166.4
+P007831,"SHIELDS, SHAVON",ULK,3775,S. Shields,FBT,Forward,team_and_name,18,447.8
 P014220,"SILVA, CHRIS",ULK,8834,C. Silva,PAR,Center,name_only,4,23.2
 P003527,"ABASS, AWUDU",VIR,7230,A. Abass,VIR,Forward,team_and_name,4,63.5
 P014005,"ALSTON JR., DERRICK",VIR,7212,D. Alston Jr.,VIR,Forward,team_and_name,17,331.6
@@ -296,18 +296,18 @@ P014738,"KLINTMAN, BO",VIR,11546,B. Klintman,VIR,Center,team_and_name,14,256.7
 P011837,"KOKILA, KEVIN",VIR,4124,K. Kokila,VIR,Center,team_and_name,14,157.1
 P014737,"MOORE, WENDELL",VIR,11547,W. Moore,VIR,Guard,team_and_name,17,372.9
 P013845,"AKOBUNDU-EHIOGU, KAODIRICHI",ZAL,7328,K. Akobundu-Ehiogu,ZAL,Center,team_and_name,4,23.6
-P008186,"BLAZEVIC, MAREK",ZAL,4280,M. Blazevic,ZAL,Center,team_and_name,9,80.6
-P012720,"BROWN, STERLING",ZAL,3888,S. Brown,ZAL,Guard,team_and_name,17,306.5
+P008186,"BLAZEVIC, MAREK",ZAL,4280,M. Blazevic,ZAL,Center,team_and_name,10,94.1
+P012720,"BROWN, STERLING",ZAL,3888,S. Brown,ZAL,Guard,team_and_name,18,331.3
 P002676,"BUTKEVICIUS, ARNAS",ZAL,4375,A. Butkevicius,ZAL,Forward,team_and_name,16,321.1
-P011987,"EDWARDS, CARSEN",ZAL,3899,C. Edwards,ZAL,Guard,team_and_name,17,390.0
-P011218,"EVANS, KEENAN",ZAL,3788,K. Evans,ZAL,Guard,team_and_name,10,167.5
+P011987,"EDWARDS, CARSEN",ZAL,3899,C. Edwards,ZAL,Guard,team_and_name,18,409.9
+P011218,"EVANS, KEENAN",ZAL,3788,K. Evans,ZAL,Guard,team_and_name,11,188.6
 P007513,"GIEDRAITIS, DOVYDAS",ZAL,3998,D. Giedraitis,ZAL,Guard,team_and_name,5,38.8
-P002328,"GRIGONIS, MARIUS",ZAL,3918,M. Grigonis,ZAL,Forward,team_and_name,17,316.2
-P013389,"LEE, SABEN",ZAL,4670,S. Lee,ZAL,Guard,team_and_name,13,244.1
+P002328,"GRIGONIS, MARIUS",ZAL,3918,M. Grigonis,ZAL,Forward,team_and_name,18,336.3
+P013389,"LEE, SABEN",ZAL,4670,S. Lee,ZAL,Guard,team_and_name,14,245.1
 P007032,"LO, MAODO",ZAL,3942,M. Lo,ZAL,Guard,team_and_name,10,115.5
-P007029,"SIRVYDIS, DEIVIDAS",ZAL,3830,D. Sirvydis,ZAL,Guard,team_and_name,4,29.9
-P011927,"SLEVA, DUSTIN",ZAL,4084,D. Sleva,ZAL,Forward,team_and_name,17,306.1
-P008192,"TUBELIS, AZUOLAS",ZAL,7221,A. Tubelis,ZAL,Forward,team_and_name,17,403.2
-P002329,"ULANOVAS, EDGARAS",ZAL,3852,E. Ulanovas,ZAL,Forward,team_and_name,17,260.6
-P000898,"VALANCIUNAS, JONAS",ZAL,11549,J. Valanciunas,ZAL,Center,team_and_name,17,353.5
-P007982,"WILLIAMS-GOSS, NIGEL",ZAL,3914,N. Williams-Goss,ZAL,Guard,team_and_name,4,67.8
+P007029,"SIRVYDIS, DEIVIDAS",ZAL,3830,D. Sirvydis,ZAL,Guard,team_and_name,5,42.6
+P011927,"SLEVA, DUSTIN",ZAL,4084,D. Sleva,ZAL,Forward,team_and_name,18,318.6
+P008192,"TUBELIS, AZUOLAS",ZAL,7221,A. Tubelis,ZAL,Forward,team_and_name,18,431.1
+P002329,"ULANOVAS, EDGARAS",ZAL,3852,E. Ulanovas,ZAL,Forward,team_and_name,18,275.4
+P000898,"VALANCIUNAS, JONAS",ZAL,11549,J. Valanciunas,ZAL,Center,team_and_name,18,364.9
+P007982,"WILLIAMS-GOSS, NIGEL",ZAL,3914,N. Williams-Goss,ZAL,Guard,team_and_name,5,88.0
