@@ -18,7 +18,7 @@ P015162,"WASHINGTON JR, TYTY",ASV,11517,T. Washington,ASV,Guard,team_and_name,15
 P015165,"WATERS, TREMONT",ASV,11515,T. Waters,ASV,Guard,team_and_name,18,340.1
 P007553,"BALCEROWSKI, OLEK",BAR,3980,A. Balcerowski,BAR,Center,team_and_name,19,304.0
 P009992,"BRIZUELA, DARIO",BAR,3967,D. Brizuela,BAR,Guard,team_and_name,17,326.5
-P015573,"DAINJA, DAIN",BAR,,,,,unmatched,2,40.1
+P015573,"DAINJA, DAIN",BAR,14009,D. Dainja,BAR,Center,team_and_name,2,40.1
 P015141,"EVBUOMWAN, TOSAN",BAR,11499,T. Evbuomwan,BAR,Forward,team_and_name,11,164.9
 P013855,"GIBSON, UMOJA",BAR,7362,U. Gibson,BAR,Guard,team_and_name,13,216.4
 P009661,"HAYES, KILLIAN",BAR,13960,K. Hayes,BAR,Guard,team_and_name,5,78.8
@@ -85,7 +85,7 @@ P009846,"BRYANT, ELIJAH",HTA,3903,E. Bryant,HTA,Guard,team_and_name,19,540.4
 P012096,"CABOCLO, BRUNO",HTA,3818,B. Caboclo,HTA,Center,team_and_name,8,56.1
 P008912,"CARRINGTON, KHADEEN",HTA,4159,K. Carrington,HTA,Guard,team_and_name,6,23.8
 P015153,"COFFEY, AMIR",HTA,11507,A. Coffey,HTA,Forward,team_and_name,15,285.5
-P015152,"GERMAN, EUGENE",HTA,11509,E. German,HTA,Guard,team_and_name,14,119.5
+P015152,"GERMAN, EUGENE",HTA,11509,E. German,BAY,Guard,name_only,14,119.5
 P010550,"GINAT, TOMER",HTA,4165,T. Ginat,HTA,Forward,team_and_name,5,17.4
 P008987,"LEDAY, ZACH",HTA,3799,Z. Leday,HTA,Forward,team_and_name,19,400.4
 P002580,"MICIC, VASILIJE",HTA,7193,V. Micic,HTA,Guard,team_and_name,15,404.6
@@ -239,7 +239,7 @@ P012515,"TARPEY, TERRY",PRS,3992,T. Tarpey,PBB,Guard,team_and_name,14,228.2
 P015168,"WARREN, TJ",PRS,11527,T. Warren,PBB,Forward,team_and_name,12,234.0
 P014728,"BALDWIN, PATRICK",RED,11494,P. Baldwin Jr,CZV,Center,team_and_name,8,77.6
 P012806,"BJELIC, ANDREJ",RED,11496,A. Bjelic,CZV,Guard,team_and_name,1,11.6
-P014163,"BUTLER, JARED",RED,8721,J. Butler,CZV,Guard,team_and_name,14,234.0
+P014163,"BUTLER, JARED",RED,8721,J. Butler,HTA,Guard,name_only,14,234.0
 P011305,"CARTER, TYSON",RED,7217,T. Carter,CZV,Guard,team_and_name,18,369.5
 P007960,"DAVIDOVAC, DEJAN",RED,3983,D. Davidovac,CZV,Forward,team_and_name,15,180.8
 P010262,"DJURISIC, NIKOLA",RED,11495,N. Djurisic,CZV,Guard,team_and_name,5,57.4
