@@ -1,0 +1,2 @@
+season,phase,round,game_code,player_id,player,team,opponent,home,starter,minutes,pts,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,reb,ast,stl,tov,blk,blk_against,pf,fd,pir,plus_minus,team_score,opp_score,win,pir_calc,fpt_est
+2026,RS,19,181,P015181,"PERRY, REGINALD",BES,ULK,1,0.0,17.833333333333332,7,2,4,1,1,0,0,1,5,6,2,0,0,0,1,4,0,8,-11.0,71,90,0,8,8.0
