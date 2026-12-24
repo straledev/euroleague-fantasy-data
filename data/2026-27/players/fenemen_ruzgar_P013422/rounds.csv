@@ -1,3 +1,4 @@
 season,phase,round,game_code,player_id,player,team,opponent,home,starter,minutes,pts,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,reb,ast,stl,tov,blk,blk_against,pf,fd,pir,plus_minus,team_score,opp_score,win,pir_calc,fpt_est
 2026,RS,17,169,P013422,"FENEMEN, RUZGAR",IST,PAR,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,89,76,1,0,0.0
 2026,RS,18,176,P013422,"FENEMEN, RUZGAR",IST,MIL,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,72,77,0,0,0.0
+2026,RS,19,189,P013422,"FENEMEN, RUZGAR",IST,TEL,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,94,103,0,0,0.0
